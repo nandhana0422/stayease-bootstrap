@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+
+        <div class="container-fluid px-lg-5">
+
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+                Stay<span class="text-success">Ease</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarContent">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="hotels.html">Hotels</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="booking.html" class="btn btn-success px-4 rounded-pill">
+                            Book Now
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Hotel Header -->
+    <section class="hotel-details-header">
+
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center flex-wrap">
+
+                <div>
+
+                    <h1>Royal Heritage Stay</h1>
+
+                    <p class="text-muted">
+                        📍 Jaipur, Rajasthan, India
+                    </p>
+
+                    <p class="text-warning">
+                        ★★★★★ <span class="text-dark">4.5 / 5 (Excellent Rating)</span>
+                    </p>
+
+                </div>
+
+                <div class="text-md-end">
+
+                    <h3 class="text-success">
+                        ₹5,200
+                        <small class="text-muted fs-6">/ night</small>
+                    </h3>
+
+                    <a href="booking.html" class="btn btn-success px-4">
+                        Book This Hotel
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Hotel Image Gallery -->
+    <section class="hotel-gallery-section">
+
+        <div class="container">
+
+            <div class="row g-3">
+
+                <div class="col-lg-7">
+
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000"
+                        class="img-fluid gallery-main"
+                        alt="Royal Heritage Hotel">
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <div class="row g-3">
+
+                        <div class="col-6">
+
+                            <img src="https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600"
+                                class="img-fluid gallery-small"
+                                alt="Heritage Hotel Exterior">
+
+                        </div>
+
+                        <div class="col-6">
+
+                            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600"
+                                class="img-fluid gallery-small"
+                                alt="Luxury Hotel Room">
+
+                        </div>
+
+                        <div class="col-6">
+
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600"
+                                class="img-fluid gallery-small"
+                                alt="Royal Hotel Interior">
+
+                        </div>
+
+                        <div class="col-6">
+
+                            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600"
+                                class="img-fluid gallery-small"
+                                alt="Hotel Bedroom">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Hotel Overview -->
+    <section class="hotel-overview py-5">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-8">
+
+                    <h2>About This Hotel</h2>
+
+                    <p class="text-muted mt-3">
+
+                        Welcome to Royal Heritage Stay, a beautiful heritage-inspired
+                        accommodation located in Jaipur, Rajasthan, India.
+
+                        Experience the charm of royal architecture, traditional
+                        Rajasthani hospitality and modern comfort. Our hotel
+                        provides elegantly designed rooms, peaceful surroundings
+                        and excellent facilities for every guest.
+
+                        Whether you are travelling with family, friends or as
+                        a couple, Royal Heritage Stay offers a memorable
+                        experience inspired by the royal culture of Rajasthan.
+
+                    </p>
+
+                    <hr>
+
+                    <h3 class="mt-4 mb-4">Hotel Facilities</h3>
+
+                    <div class="row g-4">
+
+                        <div class="col-md-4 col-6">
+                            <h5>📶 Free Wi-Fi</h5>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <h5>🏊 Swimming Pool</h5>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <h5>🍽 Multi-Cuisine Restaurant</h5>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <h5>🚗 Free Parking</h5>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <h5>❄ Air Conditioning</h5>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <h5>🛎 Room Service</h5>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <h5>💪 Fitness Center</h5>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <h5>🌳 Heritage Garden</h5>
+                        </div>
+
+                        <div class="col-md-4 col-6">
+                            <h5>🧺 Laundry Service</h5>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Booking Information -->
+                <div class="col-lg-4">
+
+                    <div class="booking-info-box shadow-sm p-4">
+
+                        <h4>Plan Your Stay</h4>
+
+                        <p class="text-muted">
+                            Experience royal hospitality and traditional
+                            Rajasthani comfort.
+                        </p>
+
+                        <hr>
+
+                        <div class="d-flex justify-content-between mb-3">
+
+                            <span>Price per night</span>
+
+                            <strong>₹5,200</strong>
+
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-3">
+
+                            <span>Guest Capacity</span>
+
+                            <strong>2 Adults</strong>
+
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-3">
+
+                            <span>Breakfast</span>
+
+                            <strong>Included</strong>
+
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-3">
+
+                            <span>Check-in</span>
+
+                            <strong>12:00 PM</strong>
+
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-3">
+
+                            <span>Check-out</span>
+
+                            <strong>11:00 AM</strong>
+
+                        </div>
+
+                        <hr>
+
+                        <a href="booking.html"
+                            class="btn btn-success w-100 py-2">
+
+                            Reserve Your Room
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Available Rooms -->
+    <section class="available-rooms py-5 bg-light">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2>Available Rooms</h2>
+
+                <p class="text-muted">
+                    Choose your perfect royal accommodation.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Standard Room -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card room-card h-100 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=700"
+                            class="card-img-top room-img"
+                            alt="Heritage Standard Room">
+
+                        <div class="card-body">
+
+                            <h4>Heritage Standard Room</h4>
+
+                            <p class="text-muted">
+                                Elegant room with traditional decor
+                                and modern facilities.
+                            </p>
+
+                            <p>👤 2 Guests</p>
+
+                            <p>🛏 1 Queen Bed</p>
+
+                            <hr>
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <h5 class="text-success">
+                                    ₹3,500
+                                    <small class="text-muted">/ night</small>
+                                </h5>
+
+                                <a href="booking.html"
+                                    class="btn btn-outline-success">
+                                    Book Now
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Deluxe Room -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card room-card h-100 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700"
+                            class="card-img-top room-img"
+                            alt="Royal Deluxe Room">
+
+                        <div class="card-body">
+
+                            <h4>Royal Deluxe Room</h4>
+
+                            <p class="text-muted">
+                                Spacious room with premium interiors
+                                and royal-style decoration.
+                            </p>
+
+                            <p>👤 3 Guests</p>
+
+                            <p>🛏 1 King Bed</p>
+
+                            <hr>
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <h5 class="text-success">
+                                    ₹5,200
+                                    <small class="text-muted">/ night</small>
+                                </h5>
+
+                                <a href="booking.html"
+                                    class="btn btn-outline-success">
+                                    Book Now
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Luxury Suite -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card room-card h-100 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700"
+                            class="card-img-top room-img"
+                            alt="Royal Luxury Suite">
+
+                        <div class="card-body">
+
+                            <h4>Royal Luxury Suite</h4>
+
+                            <p class="text-muted">
+                                Premium suite with luxurious interiors
+                                and a spacious private living area.
+                            </p>
+
+                            <p>👤 4 Guests</p>
+
+                            <p>🛏 1 King Bed + Sofa</p>
+
+                            <hr>
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <h5 class="text-success">
+                                    ₹7,800
+                                    <small class="text-muted">/ night</small>
+                                </h5>
+
+                                <a href="booking.html"
+                                    class="btn btn-outline-success">
+                                    Book Now
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Location -->
+    <section class="hotel-location py-5">
+
+        <div class="container">
+
+            <h2 class="mb-3">Hotel Location</h2>
+
+            <p class="text-muted">
+                Royal Heritage Stay, Jaipur, Rajasthan, India.
+            </p>
+
+            <div class="ratio ratio-21x9">
+
+                <iframe
+                    src="https://www.google.com/maps?q=Jaipur,Rajasthan,India&output=embed"
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer-section bg-dark text-white py-4">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <h3>Stay<span class="text-success">Ease</span></h3>
+
+                    <p>
+                        Your comfort, our priority.
+                        Find your perfect stay with us.
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotels.html">Hotels</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h5>Contact Information</h5>
+
+                    <p>Email: support@stayease.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                    <p>Location: India</p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+
+                <p class="mb-0">
+                    &copy; 2026 StayEase. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

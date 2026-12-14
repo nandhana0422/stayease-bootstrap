@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container-fluid px-lg-5">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold fs-3" href="index.html">
+            Stay<span class="text-success">Ease</span>
+        </a>
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarContent">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="hotels.html">Hotels</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="booking.html" class="btn btn-success px-4 rounded-pill">
+                        Book Now
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+
+        <div class="row">
+
+            <div class="col-lg-8">
+
+                <span class="hero-tag">
+                    ✦ YOUR JOURNEY BEGINS HERE
+                </span>
+
+                <h1>
+                    Discover Your Perfect
+                    <span>Getaway</span>
+                </h1>
+
+                <p>
+                    Experience comfort, luxury and unforgettable moments.
+                    Find the perfect stay for your next adventure with StayEase.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="hotels.html" class="btn btn-success btn-lg">
+                        Explore Hotels →
+                    </a>
+
+                    <a href="about.html" class="btn btn-outline-light btn-lg">
+                        Discover More
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- Hotel Search Section -->
+    <section class="search-section">
+
+        <div class="container">
+
+            <div class="search-box shadow">
+
+                <form action="hotels.html" method="get">
+
+                    <div class="row g-3 align-items-end">
+
+                        <div class="col-lg-3 col-md-6">
+
+                            <label class="form-label fw-semibold">
+                                Destination
+                            </label>
+
+                            <input type="text" class="form-control"
+                                placeholder="Where are you going?">
+
+                        </div>
+
+
+                        <div class="col-lg-2 col-md-6">
+
+                            <label class="form-label fw-semibold">
+                                Check-in
+                            </label>
+
+                            <input type="date" class="form-control">
+
+                        </div>
+
+
+                        <div class="col-lg-2 col-md-6">
+
+                            <label class="form-label fw-semibold">
+                                Check-out
+                            </label>
+
+                            <input type="date" class="form-control">
+
+                        </div>
+
+
+                        <div class="col-lg-2 col-md-6">
+
+                            <label class="form-label fw-semibold">
+                                Guests
+                            </label>
+
+                            <select class="form-select">
+
+                                <option>1 Guest</option>
+                                <option>2 Guests</option>
+                                <option>3 Guests</option>
+                                <option>4 Guests</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="col-lg-3 col-md-12">
+
+                            <button type="submit" class="btn btn-success w-100">
+                                Search Hotels
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Popular Destinations -->
+    <section class="destination-section py-5">
+
+        <div class="container">
+
+            <div class="section-heading text-center mb-5">
+
+                <h2>Popular Destinations</h2>
+
+                <p>Explore amazing places for your next vacation.</p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="destination-card">
+
+                        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600"
+                            alt="Goa Beach">
+
+                        <div class="destination-info">
+                            <h4>Goa</h4>
+                            <p>Beautiful beaches and relaxing stays.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="destination-card">
+
+                        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600"
+                            alt="Kerala">
+
+                        <div class="destination-info">
+                            <h4>Kerala</h4>
+                            <p>Experience nature and peaceful resorts.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="destination-card">
+
+                        <img src="https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=600"
+                            alt="Jaipur">
+
+                        <div class="destination-info">
+                            <h4>Jaipur</h4>
+                            <p>Discover royal heritage and culture.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Hotels -->
+    <section class="featured-section py-5 bg-light">
+
+        <div class="container">
+
+            <div class="section-heading text-center mb-5">
+
+                <h2>Featured Hotels</h2>
+
+                <p>Find comfort and luxury at our popular hotels.</p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Hotel 1 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card hotel-card h-100 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600"
+                            class="card-img-top" alt="Luxury Hotel">
+
+                        <div class="card-body">
+
+                            <span class="badge bg-success mb-2">Popular</span>
+
+                            <h5 class="card-title">Grand Palace Hotel</h5>
+
+                            <p class="text-muted">📍 Goa, India</p>
+
+                            <p>Enjoy a luxurious stay with beautiful surroundings.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <h5 class="text-success">₹4,500 <small class="text-muted">/ night</small></h5>
+
+                                <a href="hotel-details.html" class="btn btn-outline-success">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Hotel 2 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card hotel-card h-100 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600"
+                            class="card-img-top" alt="Resort Hotel">
+
+                        <div class="card-body">
+
+                            <span class="badge bg-warning text-dark mb-2">Best Rated</span>
+
+                            <h5 class="card-title">Ocean View Resort</h5>
+
+                            <p class="text-muted">📍 Kerala, India</p>
+
+                            <p>Relax and enjoy a peaceful vacation with premium facilities.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <h5 class="text-success">₹3,800 <small class="text-muted">/ night</small></h5>
+
+                                <a href="hotel-details.html" class="btn btn-outline-success">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Hotel 3 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card hotel-card h-100 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600"
+                            class="card-img-top" alt="Luxury Resort">
+
+                        <div class="card-body">
+
+                            <span class="badge bg-info mb-2">Recommended</span>
+
+                            <h5 class="card-title">Royal Heritage Stay</h5>
+
+                            <p class="text-muted">📍 Jaipur, India</p>
+
+                            <p>Experience traditional hospitality with modern comfort.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <h5 class="text-success">₹5,200 <small class="text-muted">/ night</small></h5>
+
+                                <a href="hotel-details.html" class="btn btn-outline-success">
+                                    View Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="text-center mt-5">
+
+                <a href="hotels.html" class="btn btn-success px-4">
+                    View All Hotels
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-section py-5">
+
+        <div class="container">
+
+            <div class="section-heading text-center mb-5">
+
+                <h2>Why Choose StayEase?</h2>
+
+                <p>We make your hotel booking experience simple and comfortable.</p>
+
+            </div>
+
+
+            <div class="row g-4 text-center">
+
+                <div class="col-md-4">
+
+                    <div class="feature-box p-4">
+
+                        <h1>🏨</h1>
+
+                        <h5>Best Hotels</h5>
+
+                        <p>Explore carefully selected hotels for a comfortable stay.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="feature-box p-4">
+
+                        <h1>💰</h1>
+
+                        <h5>Affordable Prices</h5>
+
+                        <p>Find quality accommodations that match your budget.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="feature-box p-4">
+
+                        <h1>🤝</h1>
+
+                        <h5>Easy Booking</h5>
+
+                        <p>Enjoy a simple and convenient booking experience.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Testimonials -->
+    <section class="testimonial-section py-5 bg-light">
+
+        <div class="container">
+
+            <div class="section-heading text-center mb-5">
+
+                <h2>What Our Guests Say</h2>
+
+                <p>Experiences shared by our happy customers.</p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="testimonial-card bg-white p-4 shadow-sm">
+
+                        <h5>Meera S.</h5>
+
+                        <p class="text-warning">★★★★★</p>
+
+                        <p>"A wonderful booking experience. The hotel was clean and comfortable."</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="testimonial-card bg-white p-4 shadow-sm">
+
+                        <h5>Narmadha S.</h5>
+
+                        <p class="text-warning">★★★★★</p>
+
+                        <p>"The website was easy to use, and I found a great hotel at an affordable price."</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="testimonial-card bg-white p-4 shadow-sm">
+
+                        <h5>Dev R.</h5>
+
+                        <p class="text-warning">★★★★★</p>
+
+                        <p>"StayEase made my vacation planning simple and stress-free."</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer-section bg-dark text-white py-4">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <h3>Stay<span class="text-success">Ease</span></h3>
+
+                    <p>Your comfort, our priority. Find your perfect stay with us.</p>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotels.html">Hotels</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h5>Contact Information</h5>
+
+                    <p>Email: support@stayease.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                    <p>Location: India</p>
+
+                </div>
+
+            </div>
+
+
+            <hr>
+
+            <div class="text-center">
+
+                <p class="mb-0">
+                    &copy; 2026 StayEase. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
